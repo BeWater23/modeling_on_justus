@@ -330,4 +330,4 @@ os.system("rm *.xyz")
 os.system("find . -type d -empty -delete")
 
 # Run the shell script
-subprocess.run(["~/modeling_scripts/convert_sdf.sh"], check=True)
+#subprocess.run(["~/modeling_scripts/convert_sdf.sh"], check=True)
