@@ -11,7 +11,7 @@ shutil.copy("/home/st/st_us-030601/st_ac143876/skripte/crest.slurm", slurm_file)
 
 def run_crest_jobs():
     # Get a list of all .xyz files in the current directory
-    xyz_files = [f for f in os.listdir() if f.endswith('.xyz')]
+    xyz_files = [f for f in os.listdir() if f.endswith('.xyz') and not f.startswith('.')]
 
     # Open the list_of_files.txt in append mode
     with open("list_of_files.txt", "a") as file_list:
