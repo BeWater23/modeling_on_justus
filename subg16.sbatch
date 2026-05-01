@@ -109,7 +109,7 @@
 #
 # # Job run time specified by time of real clock at wall (1:00:00 = 1 hour).
 #
-#SBATCH --time=48:00:00
+#SBATCH --time=24:00:00
 #
 ########## END QUEUEING SYSTEM JOB PARAMETERS.
 

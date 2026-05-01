@@ -7,5 +7,5 @@ for com_file in *.com; do
         exit 1
     }
 
-    sbatch --job-name="${com_file%.com}" ~/skripte/subg16.sbatch "$com_file"
+    sbatch --job-name="${com_file%.com}" ~/modeling_scripts/subg16.sbatch "$com_file"
 done

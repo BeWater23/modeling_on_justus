@@ -129,7 +129,7 @@ crest_start=$(date +%s)
 
 crest "${input_file}.xyz" \
   --T ${SLURM_CPUS_PER_TASK} \
-  --chrg 0 \
+  --chrg -1 \
   --uhf 0 \
   --nozs \
   --alpb thf \
