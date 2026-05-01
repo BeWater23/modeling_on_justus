@@ -1,0 +1,18 @@
+name: modeling
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - seaborn
+  - scikit-learn
+  - scipy
+  - numpy
+  - pandas
+  - ipykernel
+  - python=3.13
+  - statsmodels
+  - pip
+  - matplotlib
+  - jupyterlab
+  - rdkit
+  - openpyxl
