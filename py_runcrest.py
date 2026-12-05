@@ -7,7 +7,7 @@ import shutil
 
 # Copy the template SLURM file to a new file with the proper name
 slurm_file = "crest_run.slurm"
-shutil.copy("/home/st/st_us-030601/st_ac143876/skripte/crest.slurm", slurm_file)
+shutil.copy("/home/st/st_st/st_ac143876/modeling_on_justus/crest.slurm", slurm_file)
 
 def run_crest_jobs():
     # Get a list of all .xyz files in the current directory

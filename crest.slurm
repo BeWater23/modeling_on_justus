@@ -129,11 +129,11 @@ crest_start=$(date +%s)
 
 crest "${input_file}.xyz" \
   --T ${SLURM_CPUS_PER_TASK} \
-  --chrg -1 \
+  --chrg 0 \
   --uhf 0 \
   --nozs \
   --alpb thf \
-  --cluster 20 \
+  --cluster 10 \
   2>&1 | tee "${input_file}_crest.out"
 
 exit_code=${PIPESTATUS[0]}
